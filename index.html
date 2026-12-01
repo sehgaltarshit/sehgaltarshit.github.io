@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tarshit | Mechanical Engineering Portfolio</title>
+  <meta name="description" content="Mechanical design and microfabrication projects by Tarshit, IIT Bombay.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar">
+    <a class="brand" href="#home">Tarshit</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#posts">Posts</a>
+      <a href="#projects">Projects</a>
+      <a href="#publications">Publications</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-tools">
+      <button id="searchBtn" class="icon-btn" aria-label="Search projects"><i class="fa-solid fa-magnifying-glass"></i></button>
+      <button id="themeBtn" class="icon-btn" aria-label="Toggle dark mode"><i class="fa-solid fa-moon"></i></button>
+      <button id="menuBtn" class="icon-btn menu-btn" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </header>
+
+  <!-- Search bar (filters the Projects section) -->
+  <div class="searchbar" id="searchbar" hidden>
+    <input id="searchInput" type="search" placeholder="Search projects by title, tool or tag (e.g. CAD, SolidWorks, robotics)">
+  </div>
+
+  <!-- ========== HOME / ABOUT ========== -->
+  <main>
+    <section id="home" class="home">
+      <aside class="profile">
+        <img class="avatar" src="C:\Website\assets\profile.jpg" alt="Photo of Tarshit"
+             onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 10 10%22><rect width=%2210%22 height=%2210%22 fill=%22%23cfd6df%22/></svg>'">
+        <h1 class="name">Tarshit</h1>
+        <!-- Current affiliation -->
+        <p class="affil">Final year Dual Degree Student</p>
+        <p class="affil affil-sub">Aerospace Engineering, IIT Bombay</p>
+        <div class="social">
+          <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com/YOUR-GITHUB" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="mailto:your.email@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+          <a href="assets/cv.pdf" target="_blank" rel="noopener" aria-label="CV" class="cv-link">CV</a>
+        </div>
+      </aside>
+
+      <div class="about">
+        <h2 class="page-title">About me</h2>
+        <p>
+          I am a Dual Degree (B.Tech + M.Tech) student in Mechanical Engineering at IIT Bombay.
+          My research is on laser-based microfabrication, including photopolymerization, microchannels and microneedles,
+          and I am building a physics-based inverse solver pipeline for it. I enjoy mechanical design, mechatronics
+          and building things that move. Edit this paragraph to say it your way.
+        </p>
+
+        <div class="two-col">
+          <div>
+            <h3 class="col-title">Interests</h3>
+            <ul class="interests">
+              <li>Laser microfabrication</li>
+              <li>Precision manufacturing</li>
+              <li>Mechatronics and controls</li>
+              <li>Mechanical design (CAD / CAE)</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="col-title">Education</h3>
+            <ul class="education">
+              <li>
+                <i class="fa-solid fa-graduation-cap"></i>
+                <div>
+                  <span class="edu-deg">Dual Degree (B.Tech + M.Tech) in Aerospace Engineering, 2027</span>
+                  <span class="edu-inst">Indian Institute of Technology Bombay</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== POSTS ========== -->
+    <section id="posts" class="block">
+      <h2 class="page-title">Posts</h2>
+      <p class="section-note">Short write-ups, build logs and notes. Add a new &lt;article&gt; for each post.</p>
+      <div class="posts">
+        <article class="post">
+          <time datetime="2026-01-01">Jan 2026</time>
+          <h3><a href="#">Title of your first post</a></h3>
+          <p>One or two lines about what the post covers. Link it to a Markdown file, a blog, or a Drive document.</p>
+        </article>
+        <article class="post">
+          <time datetime="2026-02-01">Feb 2026</time>
+          <h3><a href="#">Title of your second post</a></h3>
+          <p>Another short summary.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS (cards are generated from script.js) ========== -->
+    <section id="projects" class="block">
+      <h2 class="page-title">Projects</h2>
+      <p class="section-note">Click a project to see its images, videos and file links.</p>
+      <div class="filters" id="filters"></div>
+      <div class="grid" id="projectGrid"></div>
+      <p class="empty" id="emptyMsg" hidden>No projects match your search.</p>
+    </section>
+
+    <!-- ========== PUBLICATIONS ========== -->
+    <section id="publications" class="block">
+      <h2 class="page-title">Publications</h2>
+      <ol class="pubs">
+        <li>
+          <span class="pub-title">Title of your paper or report</span><br>
+          <span class="pub-authors"><strong>Tarshit</strong>, Co-author A, Co-author B</span><br>
+          <span class="pub-venue">Conference or journal name, Year</span>
+          <span class="pub-links">
+            <a href="#" target="_blank" rel="noopener">PDF</a>
+            <a href="#" target="_blank" rel="noopener">DOI</a>
+          </span>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ========== RESUME ========== -->
+    <section id="resume" class="block">
+      <h2 class="page-title">Resume</h2>
+      <p class="section-note">A one-page summary is below. The full CV is a PDF.</p>
+      <a class="btn" href="assets/cv.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Download CV</a>
+
+      <div class="two-col resume-cols">
+        <div>
+          <h3 class="col-title">Experience</h3>
+          <ul class="timeline">
+            <li>
+              <span class="tl-title">Research Student, Advanced Manufacturing Lab</span>
+              <span class="tl-meta">IIT Bombay, 20XX to present</span>
+              <span class="tl-desc">Laser-based microfabrication and process modelling.</span>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="col-title">Skills</h3>
+          <ul class="chips">
+            <li>SolidWorks</li><li>Fusion 360</li><li>ANSYS</li><li>MATLAB / Simscape</li>
+            <li>Python</li><li>GD&amp;T</li><li>3D printing</li><li>Embedded (STM32)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="block">
+      <h2 class="page-title">Contact</h2>
+      <ul class="contact-list">
+        <li><i class="fa-solid fa-envelope"></i> <a href="mailto:your.email@example.com">your.email@example.com</a></li>
+        <li><i class="fa-brands fa-linkedin-in"></i> <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><i class="fa-brands fa-github"></i> <a href="https://github.com/YOUR-GITHUB" target="_blank" rel="noopener">GitHub</a></li>
+        <li><i class="fa-solid fa-location-dot"></i> IIT Bombay, Powai, Mumbai, India</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Tarshit. Built with plain HTML, CSS and JavaScript.</p>
+  </footer>
+
+  <!-- ========== PROJECT MODAL ========== -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+      <button class="modal-close" data-close aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+      <div class="viewer" id="mViewer"></div>
+      <div class="thumbs" id="mThumbs"></div>
+      <div class="modal-text">
+        <h3 id="mTitle"></h3>
+        <p class="m-meta" id="mMeta"></p>
+        <div id="mDesc"></div>
+        <div class="m-tags" id="mTags"></div>
+        <div class="m-links" id="mLinks"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
