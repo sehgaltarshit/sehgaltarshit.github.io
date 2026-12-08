@@ -272,3 +272,18 @@ body.no-scroll { overflow: hidden; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* ============ POST IMAGES ============ */
+.post { padding: 22px 0; }
+.post-images {
+  display: grid; gap: 12px; margin-top: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+.post-images.single { grid-template-columns: minmax(0, 520px); }
+.post-images figure { margin: 0; }
+.post-images img {
+  width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block;
+  border-radius: 6px; background: var(--bg-soft);
+}
+.post-images a:hover img { opacity: 0.9; }
+.post-images figcaption { margin-top: 5px; font-size: 13px; color: var(--muted); }

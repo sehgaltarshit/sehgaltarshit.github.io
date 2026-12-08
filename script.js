@@ -13,40 +13,70 @@
    ===================================================================== */
 const PROJECTS = [
   {
-    title: "Project name one",
-    year: "2026",
-    summary: "One line on what it is and what you did.",
+    title: "5-DoF Robotic Arm",
+    year: "June - December 2024",
+    summary: "Led a team of three to build a 5-DoF robotic arm for a Mars Rover",
     description: [
       "First paragraph: the problem, constraints and your role.",
       "Second paragraph: design approach, analysis, materials, results."
     ],
     tags: ["CAD", "SolidWorks", "Design"],
     media: [
-      { type: "image", src: "assets/projects/project-one/cover.jpg", caption: "Final assembly" },
-      { type: "image", src: "assets/projects/project-one/exploded.jpg", caption: "Exploded view" },
-      { type: "youtube", id: "YOUTUBE_VIDEO_ID" }
+      { type: "image", src: "assets/roboticArmImg.png", caption: "Final assembly" },
+      // Add more only when the files exist, for example:
+      { type: "video", src: "assets/armDemo.mp4", caption: "Working Demo" },
+      { type: "image", src: "assets/armCAD.png", caption: "Exploded view" }
+      // { type: "youtube", id: "REAL_VIDEO_ID" }
     ],
     links: [
-      { label: "CAD files (Google Drive)", url: "https://drive.google.com/drive/folders/YOUR_FOLDER_ID" },
-      { label: "Report (PDF)", url: "assets/projects/project-one/report.pdf" }
+      { label: "CAD files (Google Drive)", url: "https://drive.google.com/drive/folders/YOUR_FOLDER_ID" }
     ]
   },
   {
-    title: "Project name two",
-    year: "2025",
-    summary: "Another short summary.",
+    title: "Ball-balancing Stewart Platform",
+    year: "August 2026 - Present",
+    summary: "A 3-DoF Stewart platform that never lets the ball fall",
     description: ["Describe this project here."],
     tags: ["Robotics", "Controls"],
     media: [
-      { type: "image", src: "assets/projects/project-two/cover.jpg" },
-      { type: "video", src: "assets/projects/project-two/demo.mp4" }
+      { type: "video", src: "assets/ballBalancingSim.mp4" },
+      { type: "video", src: "assets/ballBalancingDemo.mp4" }
     ],
     links: [
-      { label: "GitHub", url: "https://github.com/YOUR-GITHUB/project-two" }
+      { label: "GitHub", url: "https://github.com/sehgaltarshit/YOUR-REPO" }
+    ]
+  },
+  {
+    title: "Automated Chess Board",
+    year: "August - November 2025",
+    summary: "A chess board that plays against you",
+    description: ["Describe this project here."],
+    tags: ["Robotics", "Controls"],
+    media: [
+      { type: "video", src: "assets/AutomatedChessBoard.mp4" }
+      //{ type: "video", src: "assets/ballBalancingDemo.mp4" }
+    ],
+    links: [
+      { label: "GitHub", url: "https://github.com/sehgaltarshit/YOUR-REPO" }
+    ]
+  },
+  {
+    title: "Variable Telescope",
+    year: "Winter 2020",
+    summary: "A unique type of telescope ideated by me when I was 15, which has the capabilty of providing different magnifications with a single eyepiece",
+    description: ["Describe this project here."],
+    tags: ["Design"],
+    media: [
+      { type: "image", src: "assets/telescope1.jpg" },
+      { type: "image", src: "assets/telescope2.jpg" },
+      { type: "image", src: "assets/telescope3.jpg" },
+      { type: "image", src: "assets/telescope4.jpg" }
+    ],
+    links: [
+      { label: "GitHub", url: "https://github.com/sehgaltarshit/YOUR-REPO" }
     ]
   }
 ];
-
 /* =====================================================================
    2. SITE LOGIC (you normally do not need to edit below this line)
    ===================================================================== */
