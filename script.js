@@ -17,10 +17,10 @@ const PROJECTS = [
     year: "June - December 2024",
     summary: "Led a team of three to build a 5-DoF robotic arm for a Mars Rover",
     description: [
-      "First paragraph: the problem, constraints and your role.",
-      "Second paragraph: design approach, analysis, materials, results."
+      //"First paragraph: the problem, constraints and your role.",
+      //"Second paragraph: design approach, analysis, materials, results."
     ],
-    tags: ["CAD", "SolidWorks", "Design"],
+    tags: ["Mechatronics", "Design", "CAD"],
     media: [
       { type: "image", src: "assets/roboticArmImg.png", caption: "Final assembly" },
       // Add more only when the files exist, for example:
@@ -29,42 +29,42 @@ const PROJECTS = [
       // { type: "youtube", id: "REAL_VIDEO_ID" }
     ],
     links: [
-      { label: "CAD files (Google Drive)", url: "https://drive.google.com/drive/folders/YOUR_FOLDER_ID" }
+      { label: "GitHub", url: "https://github.com/sehgaltarshit/IITB-Mars-Rover-Team" }
     ]
   },
   {
     title: "Ball-balancing Stewart Platform",
     year: "August 2026 - Present",
     summary: "A 3-DoF Stewart platform that never lets the ball fall",
-    description: ["Describe this project here."],
-    tags: ["Robotics", "Controls"],
+    description: [],
+    tags: ["Robotics", "Controls", "Image-processing", "Embedded-systems"],
     media: [
       { type: "video", src: "assets/ballBalancingSim.mp4" },
       { type: "video", src: "assets/ballBalancingDemo.mp4" }
     ],
     links: [
-      { label: "GitHub", url: "https://github.com/sehgaltarshit/YOUR-REPO" }
+      { label: "GitHub", url: "https://github.com/sehgaltarshit/Ball-Balancing-Stewart-Platfrom" }
     ]
   },
   {
     title: "Automated Chess Board",
     year: "August - November 2025",
     summary: "A chess board that plays against you",
-    description: ["Describe this project here."],
-    tags: ["Robotics", "Controls"],
+    description: [],
+    tags: ["Mechatronics", "Embedded-systems"],
     media: [
       { type: "video", src: "assets/AutomatedChessBoard.mp4" }
       //{ type: "video", src: "assets/ballBalancingDemo.mp4" }
     ],
     links: [
-      { label: "GitHub", url: "https://github.com/sehgaltarshit/YOUR-REPO" }
+      { label: "GitHub", url: "https://github.com/sehgaltarshit/Automated-Chess-Board" }
     ]
   },
   {
     title: "Variable Telescope",
     year: "Winter 2020",
     summary: "A unique type of telescope ideated by me when I was 15, which has the capabilty of providing different magnifications with a single eyepiece",
-    description: ["Describe this project here."],
+    description: [],
     tags: ["Design"],
     media: [
       { type: "image", src: "assets/telescope1.jpg" },
@@ -73,15 +73,29 @@ const PROJECTS = [
       { type: "image", src: "assets/telescope4.jpg" }
     ],
     links: [
-      { label: "GitHub", url: "https://github.com/sehgaltarshit/YOUR-REPO" }
+      { label: "GitHub", url: "https://github.com/sehgaltarshit/Vario-Telescope" }
     ]
   },
+  {
+  title: "Face Recognition Attendance System",
+  year: "January - April 2026",
+  summary: "An application to mark attendance of students by detecting and recognizing faces using images taken by course instructor",
+  description: [],//description: ["Describe this project here."],
+  tags: ["Image-processing"],
+  media: [
+    { type: "image", src: "assets/ip1.png" },
+    { type: "image", src: "assets/ip2.png" }
+  ],
+  links: [
+    { label: "GitHub", url: "https://github.com/sehgaltarshit/Face-Recognition-Attendance-System" }
+  ]
+},
   {
     title: "Tracking Targets through Blind Doppler",
     year: "January - April 2026",
     summary: "Tracking a traget using blink doppler with the help of Linear, Extended and Unscented Kalman Filters",
-    description: ["Describe this project here."],
-    tags: ["Robotics", "Controls"],
+    description: [],//description: ["Describe this project here."],
+    tags: ["State-estimation", "Controls"],
     media: [
       { type: "video", src: "assets/LKF.mp4" },
       { type: "video", src: "assets/EKF.mp4" },
@@ -89,20 +103,48 @@ const PROJECTS = [
       //{ type: "image", src: "assets/ProblemStatement.pdf" }
     ],
     links: [
-      { label: "GitHub", url: "https://github.com/sehgaltarshit/YOUR-REPO" }
+      { label: "GitHub", url: "https://github.com/sehgaltarshit/Target-Tracking-throught-a-Blind-Doppler" }
     ]
   },
   {
     title: "Kinematic Analysis of Harmonic Drives",
     year: "January - July 2025",
     summary: "A matlab script which takes in profile of flexspline and wave generator teeth and and gives the animation of their tooth interaction using a cam-follower model",
-    description: ["Describe this project here."],
-    tags: ["Robotics", "Controls"],
+    description: [],//description: ["Describe this project here."],
+    tags: ["Kinematics"],
     media: [
       { type: "video", src: "assets/harmonicAnimation.mp4" }
     ],
     links: [
-      { label: "GitHub", url: "https://github.com/sehgaltarshit/YOUR-REPO" }
+      { label: "GitHub", url: "https://github.com/sehgaltarshit/Analysis-of-Harmonic-Drives" }
+    ]
+  },
+  {
+    title: "Adaptive Angle of Attack Control",
+    year: "January - April 2025",
+    summary: "An adpative angle of controller to control the elevator angle to follow the reference model, along with some unmodelled dynamics",
+    description: [],//description: ["Describe this project here."],
+    tags: ["Robotics", "Controls"],
+    media: [
+      { type: "video", src: "assets/adaptiveControl.mp4" },
+      { type: "video", src: "assets/adaptiveControl2.mp4" },
+      { type: "image", src: "assets/ae666problemStatement.png" }
+    ],
+    links: [
+      { label: "GitHub", url: "https://github.com/sehgaltarshit/Adaptive-Angle-of-Attack-Control" }
+    ]
+  },
+  {
+    title: "A module on Celestial Coordinate Systems and Time",
+    year: "Summer 2023",
+    summary: "A beginner friendly content on Celestial Coordinate Systems and Time, made as one of several modules which were launched as a course on Astronomy for IIT Bombay students, by IITB's Astronomy club KRITTIKA",
+    description: [],//description: ["Describe this project here."],
+    tags: ["Astronomy"],
+    media: [
+      { type: "image", src: "assets/coordinateSystem.png" }
+    ],
+    links: [
+      { label: "GitHub", url: "https://github.com/sehgaltarshit/Krittika-Volunteer-Celestial-Coordinate-System-Time-" }
     ]
   }
 ];
