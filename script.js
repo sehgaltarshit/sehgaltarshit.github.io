@@ -75,6 +75,35 @@ const PROJECTS = [
     links: [
       { label: "GitHub", url: "https://github.com/sehgaltarshit/YOUR-REPO" }
     ]
+  },
+  {
+    title: "Tracking Targets through Blind Doppler",
+    year: "January - April 2026",
+    summary: "Tracking a traget using blink doppler with the help of Linear, Extended and Unscented Kalman Filters",
+    description: ["Describe this project here."],
+    tags: ["Robotics", "Controls"],
+    media: [
+      { type: "video", src: "assets/LKF.mp4" },
+      { type: "video", src: "assets/EKF.mp4" },
+      { type: "video", src: "assets/UKF.mp4" }
+      //{ type: "image", src: "assets/ProblemStatement.pdf" }
+    ],
+    links: [
+      { label: "GitHub", url: "https://github.com/sehgaltarshit/YOUR-REPO" }
+    ]
+  },
+  {
+    title: "Kinematic Analysis of Harmonic Drives",
+    year: "January - July 2025",
+    summary: "A matlab script which takes in profile of flexspline and wave generator teeth and and gives the animation of their tooth interaction using a cam-follower model",
+    description: ["Describe this project here."],
+    tags: ["Robotics", "Controls"],
+    media: [
+      { type: "video", src: "assets/harmonicAnimation.mp4" }
+    ],
+    links: [
+      { label: "GitHub", url: "https://github.com/sehgaltarshit/YOUR-REPO" }
+    ]
   }
 ];
 /* =====================================================================
