@@ -61,7 +61,7 @@ const PROJECTS = [
     ]
   },
   {
-    title: "Variable Telescope",
+    title: "Vario Telescope",
     year: "Winter 2020",
     summary: "A unique type of telescope ideated by me when I was 15, which has the capabilty of providing different magnifications with a single eyepiece",
     description: [],
